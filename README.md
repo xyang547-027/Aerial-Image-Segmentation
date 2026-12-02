@@ -11,7 +11,7 @@ HERE keeps its maps current by extracting road markings (crosswalks, stop lines,
 - **Metric:** mean IoU over the 7 foreground classes (background excluded), because about 99% of pixels are background and plain accuracy is not informative.
 - **Model:** U-Net with attention gates and a ConvNeXtV2-tiny encoder; weighted cross-entropy + Dice loss; AdamW, one-cycle schedule, 512 px crops.
 
-## Key results (validation set, one training run per model)
+## Key results
 
 | Model | Mean IoU |
 |---|---|
