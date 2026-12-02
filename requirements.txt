@@ -1,0 +1,13 @@
+torch
+torchvision
+timm
+numpy
+pandas
+scipy
+pillow
+opencv-python
+matplotlib
+tqdm
+jupyter
+# only for notebooks in 3_exploratory_san
+transformers
