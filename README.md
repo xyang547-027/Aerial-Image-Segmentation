@@ -70,9 +70,6 @@ The imagery, masks and trained weights are provided by HERE Technologies and are
 
 ## Limitations
 
-- One training run per model, so run-to-run variation is not measured.
-- The validation tiles are also used to pick the best checkpoint, and there is no separate test set.
-- Leakage between neighboring parent tiles has not been checked.
 - Results describe fusion under the current labeling setup (low-res masks as ground truth) and do not show that high-res imagery lacks value.
 
 ## Next steps
