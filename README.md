@@ -33,7 +33,7 @@ notebooks/
   0_data/               data overview and low-res vs high-res mask agreement
   1_baseline/           low-res U-Net baseline
   2_fusion/             fusion experiments, diagnostics and evaluation
-  3_exploratory_san/    exploratory work adapting the Side Adapter Network (sponsor-suggested paper)
+  3_exploratory_san/    exploratory work adapting the Side Adapter Network
 figures/                legend of mask colors
 requirements.txt
 ```
